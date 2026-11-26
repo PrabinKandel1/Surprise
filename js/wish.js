@@ -1,0 +1,1 @@
+(()=>{const button=document.getElementById('wishButton'),confirm=document.getElementById('wishConfirm');button.addEventListener('click',()=>{button.disabled=true;button.textContent='Your wish is on its way ♡';confirm.classList.add('show');setTimeout(()=>location.href='birthday.html',4200)})})();

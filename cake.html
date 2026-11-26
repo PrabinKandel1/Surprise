@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f9eeeb" />
+    <meta
+      name="description"
+      content="A little birthday universe made with love."
+    />
+    <title>A candle for you ♡</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Allura&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/cake.css" />
+  </head>
+  <body class="cake-page">
+    <div class="film-grain" aria-hidden="true"></div>
+    <main class="cake-shell">
+      <p class="eyebrow">A LITTLE BIRTHDAY RITUAL</p>
+      <h1>A wish begins<br /><em>with a little light.</em></h1>
+      <p class="cake-instruction" id="instruction">
+        Pick up the candle and gently slide it onto your cake.
+      </p>
+      <div class="cake-scene">
+        <div class="halo"></div>
+        <div class="cake" aria-label="A decorated pink birthday cake">
+          <div class="cake-top"></div>
+          <div class="cake-body">
+            <i class="drip d1"></i><i class="drip d2"></i><i class="drip d3"></i
+            ><i class="drip d4"></i><i class="pearl p1"></i
+            ><i class="pearl p2"></i><i class="pearl p3"></i
+            ><i class="pearl p4"></i>
+          </div>
+          <div class="plate"></div>
+          <div class="candle-home" id="candleHome">
+            <div class="candle">
+              <i class="wick"></i><i class="flame" id="flame"><b></b></i>
+            </div>
+          </div>
+        </div>
+        <div class="candle-tray" id="tray">
+          <span class="tray-spark">✧</span
+          ><button
+            class="loose-candle"
+            id="looseCandle"
+            type="button"
+            aria-label="Pick up the candle and move it onto the cake"
+          >
+            <i></i></button
+          ><span class="tray-arrow">↑</span>
+        </div>
+      </div>
+      <p class="gesture-tip" id="gestureTip">
+        Touch and slide the candle upwards, or focus it and press Enter
+      </p>
+    </main>
+    <div class="modal" id="candleModal" aria-hidden="true">
+      <div class="modal-card">
+        <span class="modal-star">✧</span>
+        <p class="eyebrow">JUST FOR YOU</p>
+        <h2 id="modalTitle">I will light the candle for you.</h2>
+        <p id="modalCopy">
+          Because today, every little light deserves to shine for you.
+        </p>
+        <button class="pill-button" id="modalAction">Light it for me ♡</button>
+      </div>
+    </div>
+    <script src="js/cake.js"></script>
+  </body>
+</html>
